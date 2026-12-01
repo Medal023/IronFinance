@@ -1,0 +1,7 @@
+IronFinance V0.0.3 — validação de 01/12/2026
+- npm test: 6/6 testes financeiros aprovados.
+- npm run build: TypeScript e Vite concluídos.
+- Prévia em navegador: painel, navegação para lançamentos, inclusão de despesa de R$ 12,35, busca pelo lançamento e troca de tema verificados.
+- Supabase não configurado neste deploy. Login, envio de e-mail, persistência e isolamento por usuário precisam de teste de integração.
+
+V0.0.4: 13/13 testes locais aprovados. Inclui operações financeiras e testes de API com identidades simuladas e SQLite. Build estático e Worker compilados. A validação de isolamento local não simula o login de duas contas reais de ChatGPT.
